@@ -1,0 +1,8 @@
+venv/
+DeepGuard_AI/venv/
+__pycache__/
+*.pyc
+outputs/dataset/
+outputs/extracted_frames/
+outputs/uploads/
+faceforensics_download_v4.py
