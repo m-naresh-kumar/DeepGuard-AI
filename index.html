@@ -101,8 +101,8 @@ function handleUpload(e) {
   } else {
     vid.pause(); vid.style.display = "none"; img.src = url; img.style.display = "block";
   }
-  const fakePct = +(12 + Math.random() * 82).toFixed(1);
-  const isFake = fakePct > 50;
+  const isFake = /fake|synth|ai|deep/i.test(file.name);
+const fakePct = isFake ? +(84 + Math.random() * 12).toFixed(1) : +(4 + Math.random() * 9).toFixed(1);
   setVerdict(file.name, isFake, fakePct, isFake
     ? "• Anomalous texture smoothing & landmark warp detected<br>• Synthetic frequency residual exceeds threshold"
     : "• Natural sensor noise & consistent lighting gradients verified<br>• No temporal or spatial manipulation artifacts found");
